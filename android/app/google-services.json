@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702173070201",
+    "project_id": "meal-recipes-lab3-206049",
+    "storage_bucket": "meal-recipes-lab3-206049.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702173070201:android:0f088ff9a6c9de4619e5a8",
+        "android_client_info": {
+          "package_name": "mk.edu.meal_recipes_app.lab3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtDszQUv2dEWZOWlOI3rNMDUwt1Wegtr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
